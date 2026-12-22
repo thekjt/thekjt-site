@@ -4,3 +4,5 @@ Disallow: /assets/james-kim-portrait.png
 Disallow: /assets/james-kim-portrait-v2.png
 
 Sitemap: https://thekjt.com/sitemap.xml
+
+#DaumWebMasterTool:521711a3fd5ac15c8b2650a874e8d07465edeab8db39d1c9b20b19b930810f0e:ANvGM16H7lreemQleAEgWQ==
