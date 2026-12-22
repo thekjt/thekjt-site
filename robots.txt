@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /assets/james-kim-portrait.png
+Disallow: /assets/james-kim-portrait-v2.png
+
+Sitemap: https://thekjt.com/sitemap.xml

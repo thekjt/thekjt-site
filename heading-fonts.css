@@ -1,0 +1,43 @@
+@font-face {
+  font-family: "Maru Buri";
+  src: url("assets/fonts/maru-buri-semibold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("assets/fonts/cormorant-garamond-latin.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+main :is(h1, h2) {
+  font-family: "Maru Buri", var(--sans), serif;
+  font-weight: 600;
+  font-synthesis: none;
+}
+
+.eyebrow {
+  font-family: "Cormorant Garamond", var(--sans), serif;
+}
+
+/* Match the width of the opening Korean words. */
+.hero .hero-eyebrow {
+  font-size: clamp(18px, 2.1vw, 31px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0;
+  margin-bottom: 12px;
+}
+@media (min-width: 1600px) {
+  .hero .hero-eyebrow { font-size: 33px; }
+}
+@media (max-width: 900px) {
+  .hero .hero-eyebrow { font-size: 20px; }
+}
+@media (max-width: 680px) {
+  .hero .hero-eyebrow { font-size: clamp(15.5px, 4vw, 23px); }
+}

@@ -1,0 +1,27 @@
+.ss-home{background:var(--navy-deep);color:#f7f0e3;border-block:1px solid #d7b77c50}
+.ss-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(30px,7vw,100px);align-items:center}
+.ss-copy>p:not(.eyebrow){margin-top:20px;line-height:1.95;color:#d0d9e4}
+.ss-copy>p.ss-motto{color:var(--gold);font-size:clamp(19px,2.1vw,27px);font-weight:600}
+.ss-actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+.ss-button{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:10px 15px;border:1px solid #ac8b52;color:var(--ink);font-size:.94rem;font-weight:600}
+.ss-button svg{width:18px;height:18px;flex:none;color:#806136}
+.ss-home .ss-button{color:#f7f0e3}.ss-home .ss-button svg{color:var(--gold)}
+.ss-button:hover{background:#d7b77c24}
+.ss-carousel{max-width:425px;width:100%;margin-inline:auto}
+.ss-frame{padding:8px;border:1px solid #d7b77c66}
+.ss-frame a{display:block}.ss-frame img,.ss-archive img,.ss-detail img{width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:var(--navy-deep)}
+.ss-caption{display:block;padding:10px 5px 3px;color:#f0d19a;font-size:.9rem}
+.ss-controls{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:12px;color:var(--gold);font-size:.9rem}
+.ss-controls button{min-width:44px;min-height:44px;padding:5px 9px;border:1px solid #d7b77c70;background:transparent;color:inherit}
+.ss-controls button:hover{background:#d7b77c24}
+.ss-archive{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.ss-archive a{display:block;height:100%;background:#fff;border:1px solid var(--line)}
+.ss-archive a:hover{border-color:var(--gold-dark)}
+.ss-archive a>div{padding:15px}.ss-archive h2{font-size:1.1rem;margin:4px 0 8px}.ss-issue{color:var(--gold-dark);font-weight:600}
+.ss-detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(25px,5vw,72px);align-items:start}
+.ss-detail figure{max-width:500px}.ss-prose>p{margin-bottom:16px;line-height:1.95}.ss-prose blockquote{margin:0 0 25px;padding:8px 0 8px 18px;border-left:3px solid var(--gold);font-size:clamp(20px,2.4vw,31px);font-weight:600;line-height:1.6}.ss-detail-motto{color:var(--gold-dark);padding-top:15px;border-top:1px solid var(--line)}
+@media(max-width:900px){.ss-archive{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.ss-grid,.ss-detail{grid-template-columns:1fr}.ss-archive{gap:14px}.ss-archive a>div{padding:10px}.ss-archive h2{font-size:1rem}.ss-archive a>div>p:last-child{font-size:.94rem}}
+.ss-motto,.ss-detail-motto,.ss-card-quote,.ss-prose blockquote{font-family:"Maru Buri",var(--sans),serif;font-weight:600;font-synthesis:none}
+.page-hero .ss-motto{color:var(--gold);font-size:clamp(19px,2.1vw,27px)}
+.ss-quote-mark{color:var(--gold-dark);font-size:1.52em;line-height:0;vertical-align:-.11em}
