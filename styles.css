@@ -65,3 +65,7 @@ dialog{border:1px solid #bc9d66;padding:0;background:var(--cream);color:var(--in
 @media(max-width:680px){.hero-art figcaption span:last-child,.hero-foot,.hero-foot>a,.hero .eyebrow,.eyebrow,.values small,.service-name>span,.visual-small,.visual-caption,.work-meta,.filter-bar p,.experience-copy>p.experience-note,.experience-sign>p,.process-grid small,.copy-small,.required,.form-note,.footer-bottom,.footer-bottom>p,.dialog-toolbar>span,.project-source-note,.hero-actions .text-link,.breadcrumb,.greeting-mark>p,.greeting-copy>p.career-caption,.principle-grid article>span,.case-index-link p,.case-library .filter,.footer-links,.task-item>span,.task-item>strong,.video-title-visual small,.greeting-identity .greeting-portrait figcaption span,.engagement-label{font-size:11px!important}}
 .keep-together{white-space:nowrap}
 .bg-cream{background:transparent!important}
+
+/* 2026-12-23 아델라인: 첫 화면 영문 슬로건 */
+.hero-slogan-en{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;letter-spacing:.02em;color:var(--gold);margin-top:18px}
+@media(max-width:680px){.hero-slogan-en{font-size:17px;margin-top:12px}}
