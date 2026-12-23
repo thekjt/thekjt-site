@@ -111,3 +111,14 @@ dialog{border:1px solid #bc9d66;padding:0;background:var(--cream);color:var(--in
 .portfolio .portfolio-grid .work-visual{aspect-ratio:3/2}
 .portfolio .portfolio-grid .photo-visual img{object-fit:cover;object-position:center}
 .portfolio .portfolio-grid .photo-visual img[src*="cheonggye-launch"]{object-position:right center}
+/* 2026-12-23 아델라인: 작은 골드 글씨 진하게·키우기 — 나머지 */
+:root{--gold-dark:#6b4f24}
+.principle-grid article>span{font-size:11px;color:#6b4f24;font-weight:600}
+.case-search label{font-size:12px;color:#6b4f24;font-weight:600}
+.task-more summary{font-size:12px;color:#6b4f24}
+.task-more summary::after{color:#6b4f24}
+.project-facts dt{color:#6b4f24;font-weight:600}
+.people-links a{color:#6b4f24}
+.engagement-label{font-size:12px!important;color:#6b4f24!important;font-weight:600}
+.retainer-steps span{font-size:12px!important;color:#6b4f24!important}
+.task-item>span{color:#6b4f24}
