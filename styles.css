@@ -148,3 +148,5 @@ p,li,dd,figcaption,.section-intro,.page-description{text-wrap:pretty}
 .case-library .filter:hover,.case-library .filter:focus-visible{background:#a9844a;color:#fff}
 .case-library .filter.active{background:#a9844a;color:#fff}
 @media (max-width:680px){.case-library .filter-bar{gap:6px}.case-library .filter{font-size:12px!important;padding:6px 10px!important}}
+/* 2026-12-24 아델라인: 분야 메뉴 옆 사례 수 표시 숨김 */
+#portfolio-count{display:none!important}
