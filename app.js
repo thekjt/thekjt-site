@@ -52,6 +52,9 @@
       const searchText = (card.dataset.search || card.textContent).toLocaleLowerCase('ko');
       const visible = categoryMatches && searchText.includes(query);
       card.hidden = !visible;
+      /* 2026-12-23 아델라인: 분야별 순서 (data-rank="events:1 international:2") */
+      const rank = (card.dataset.rank || '').split(' ').find((r) => r.split(':')[0] === activeCategory);
+      card.style.order = rank ? rank.split(':')[1] : (activeCategory === 'all' ? '' : '100');
       if (visible) count++;
     });
     const counter = $('#portfolio-count');
