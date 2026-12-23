@@ -142,3 +142,9 @@ p,li,dd,figcaption,.section-intro,.page-description{text-wrap:pretty}
 .case-field-boxes a{display:inline-block;padding:7px 14px;border:1px solid #a9844a;color:#6b4f24;font-size:13px;font-weight:600;line-height:1.3;letter-spacing:.01em;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
 .case-field-boxes a:hover,.case-field-boxes a:focus-visible{background:#a9844a;color:#fff}
 @media (max-width:680px){.case-field-boxes{gap:6px}.case-field-boxes a{padding:6px 10px;font-size:12px}}
+/* 2026-12-24 아델라인: 사례 페이지 분야 메뉴를 메인과 같은 골드 박스로 */
+.case-library .filter-bar{gap:8px;flex-wrap:wrap}
+.case-library .filter{border:1px solid #a9844a!important;background:transparent;color:#6b4f24;font-size:13px!important;font-weight:600;padding:7px 14px!important;min-height:0;line-height:1.3;white-space:nowrap;transition:background .2s,color .2s}
+.case-library .filter:hover,.case-library .filter:focus-visible{background:#a9844a;color:#fff}
+.case-library .filter.active{background:#a9844a;color:#fff}
+@media (max-width:680px){.case-library .filter-bar{gap:6px}.case-library .filter{font-size:12px!important;padding:6px 10px!important}}
