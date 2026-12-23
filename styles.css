@@ -155,3 +155,13 @@ p,li,dd,figcaption,.section-intro,.page-description{text-wrap:pretty}
 .site-header .brand-text small{font-size:11.3px;font-weight:700;letter-spacing:.19em;margin-right:-.19em}
 @media(max-width:1100px){.site-header .brand-text small{font-size:10.2px}}
 @media(max-width:680px){.site-header .brand-text small{font-size:9.6px}}
+/* 2026-12-24 아델라인: 바닥글 로고·글씨 - 머리글과 같은 서체, 2배 이상 크게 */
+.site-footer .brand{gap:24px}
+.site-footer .brand-text{gap:6px}
+.site-footer .brand-text strong{font-family:"Maru Buri",var(--sans),serif;font-weight:600;font-synthesis:none}
+.site-footer .brand-text small{font-weight:700;letter-spacing:.19em;margin-right:-.19em}
+.footer-top .brand img{width:104px;height:104px}
+.footer-top .brand-text strong{font-size:38px}
+.footer-top .brand-text small{font-size:21.5px}
+@media(max-width:680px){.site-footer .brand{gap:16px}.footer-top .brand img{width:90px;height:90px}.footer-top .brand-text strong{font-size:32px}.footer-top .brand-text small{font-size:18.1px}}
+@media(max-width:380px){.footer-top .brand img{width:80px;height:80px}.footer-top .brand-text strong{font-size:29px}.footer-top .brand-text small{font-size:16.4px}}
