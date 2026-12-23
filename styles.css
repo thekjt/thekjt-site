@@ -136,3 +136,9 @@ h1,h2,h3{text-wrap:balance}
 p,li,dd,figcaption,.section-intro,.page-description{text-wrap:pretty}
 .portfolio-note,.form-description,.work-button>p,.faq-list p,.price-note,.work-card p{text-wrap:balance}
 .price-card p{text-wrap:balance}
+
+/* 2026-12-24 아델라인: 메인 사례 분야 골드 박스 */
+.case-field-boxes{display:flex;flex-wrap:wrap;gap:8px}
+.case-field-boxes a{display:inline-block;padding:7px 14px;border:1px solid #a9844a;color:#6b4f24;font-size:13px;font-weight:600;line-height:1.3;letter-spacing:.01em;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
+.case-field-boxes a:hover,.case-field-boxes a:focus-visible{background:#a9844a;color:#fff}
+@media (max-width:680px){.case-field-boxes{gap:6px}.case-field-boxes a{padding:6px 10px;font-size:12px}}
