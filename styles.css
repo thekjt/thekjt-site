@@ -69,3 +69,4 @@ dialog{border:1px solid #bc9d66;padding:0;background:var(--cream);color:var(--in
 /* 2026-12-23 아델라인: 첫 화면 영문 슬로건 */
 .hero-slogan-en{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;letter-spacing:.02em;color:var(--gold);margin-top:18px;white-space:nowrap;display:inline-block;line-height:1.2}
 @media(max-width:680px){.hero-slogan-en{margin-top:12px}}
+.hero-foot p .keep-together{color:inherit;margin-inline:0}
