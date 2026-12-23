@@ -127,3 +127,4 @@ dialog{border:1px solid #bc9d66;padding:0;background:var(--cream);color:var(--in
 .greeting-portrait figcaption span,.greeting-identity .greeting-portrait figcaption span{font-size:13px!important;color:#3f4a55!important}
 .greeting-signature>span{font-size:13px!important;color:#3f4a55!important}
 .career-caption{font-size:13px!important;color:#3f4a55!important;line-height:1.8}
+.greeting-portrait figcaption span{white-space:nowrap}
