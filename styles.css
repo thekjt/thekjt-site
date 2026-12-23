@@ -110,3 +110,4 @@ dialog{border:1px solid #bc9d66;padding:0;background:var(--cream);color:var(--in
 /* 2026-12-23 아델라인: 메인 대표 사례 사진을 박스에 꽉 차게 */
 .portfolio .portfolio-grid .work-visual{aspect-ratio:3/2}
 .portfolio .portfolio-grid .photo-visual img{object-fit:cover;object-position:center}
+.portfolio .portfolio-grid .photo-visual img[src*="cheonggye-launch"]{object-position:right center}
