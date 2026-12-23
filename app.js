@@ -68,6 +68,10 @@
     });
     applyFilters();
   }));
+  /* 2026-12-23 아델라인: cases.html#분야 로 들어오면 해당 분야 선택 */
+  const hashFilter = location.hash.slice(1);
+  if (hashFilter) { const target = $$('.filter').find((b) => b.dataset.filter === hashFilter); if (target) target.click(); }
+
   $('#case-search')?.addEventListener('input', applyFilters);
   $('#case-reset')?.addEventListener('click', () => {
     $('#case-search').value = '';

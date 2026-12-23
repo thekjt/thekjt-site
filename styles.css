@@ -90,3 +90,20 @@ dialog{border:1px solid #bc9d66;padding:0;background:var(--cream);color:var(--in
 .task-inquiry i{font-style:normal}
 .task-inquiry:hover{color:#806136;border-color:#806136}
 @media(max-width:680px){.task-grid{grid-template-columns:1fr!important}.task-item>p,.task-more summary{padding-left:32px}.task-more summary,.task-panel p.task-deliver{font-size:11px!important}.task-panel p{font-size:12px}}
+/* 2026-12-23 아델라인: 대표 인사말 — 골드 로고 글자, 行中 */
+.greeting-head{display:flex;justify-content:space-between;align-items:flex-start;gap:30px}
+.greeting-wordmark{width:120px;height:auto;flex:none;margin-top:4px}
+.ceo-haengjung{margin-left:auto;height:90px;width:auto}
+@media(max-width:680px){.greeting-head{flex-direction:column-reverse;gap:12px}.greeting-wordmark{width:60px;align-self:flex-end;margin-top:0}.ceo-haengjung{height:64px}}
+/* 2026-12-23 아델라인: 작은 골드 글씨 진하게·키우기 */
+.eyebrow{font-size:13px;font-weight:700;color:#6b4f24}
+.eyebrow.light{color:var(--gold)}
+.page-subnav{font-size:14px;color:#4f3f24}
+.company-facts dt{color:#6b4f24;font-weight:600}
+.greeting-signature>span{font-size:12px;color:#5c4a2e}
+.greeting-portrait figcaption span{font-size:12px;color:#4f4a40}
+.career-caption{font-size:12px;color:#59584f}
+@media(max-width:680px){.eyebrow{font-size:12px!important}.page-subnav{font-size:12px}.career-caption,.greeting-signature>span,.greeting-portrait figcaption span{font-size:12px!important}}
+/* 2026-12-23 아델라인: 메인 분야별 대표 사례 — 분야 사례 모두 보기 */
+.field-more{display:inline-flex;gap:8px;align-items:center;margin-top:14px;font-size:12px;font-weight:600;color:#6b4f24;border-bottom:1px solid #b39a70;padding-bottom:1px}
+.field-more:hover{color:var(--ink);border-color:var(--ink)}
