@@ -131,7 +131,8 @@ dialog{border:1px solid #bc9d66;padding:0;background:var(--cream);color:var(--in
 .mobile-br{display:none}
 @media(max-width:680px){.mobile-br{display:inline}}
 /* 2026-12-23 아델라인: 줄바꿈 다듬기 — 마지막 줄에 한두 단어만 남지 않게 */
-h1,h2,h3,.hero-slogan-en{text-wrap:balance}
+h1,h2,h3{text-wrap:balance}
+.hero-slogan-en{white-space:nowrap;text-wrap:nowrap}
 p,li,dd,figcaption,.section-intro,.page-description{text-wrap:pretty}
 .portfolio-note,.form-description,.work-button>p,.faq-list p,.price-note,.work-card p{text-wrap:balance}
 .price-card p{text-wrap:balance}
