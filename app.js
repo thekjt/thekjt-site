@@ -123,6 +123,33 @@
     $('#project-close').focus();
   };
   $$('[data-project-open]').forEach((button) => button.addEventListener('click', () => openProject(button.dataset.projectOpen, button)));
+  /* 2026-12-24 아델라인: 메인 분야별 대표 사례 = 사례 페이지 각 분야 1번 (자동) */
+  const repCards = $$('.work-card[data-field]');
+  if (repCards.length) {
+    fetch('cases.html', { cache: 'no-cache' }).then((r) => r.ok ? r.text() : '').then((html) => {
+      if (!html) return;
+      const doc = new DOMParser().parseFromString(html, 'text/html');
+      const all = [...doc.querySelectorAll('.portfolio-grid .work-card')];
+      repCards.forEach((rep) => {
+        const more = rep.querySelector('.field-more');
+        const key = (more?.getAttribute('href') || '').split('#')[1];
+        if (!key) return;
+        const rankOf = (c) => { const r = (c.dataset.rank || '').split(' ').find((x) => x.split(':')[0] === key); return r ? Number(r.split(':')[1]) : 100; };
+        const pick = all.map((c, i) => ({ c, i })).filter(({ c }) => (c.dataset.categories || '').split(' ').includes(key))
+          .sort((a, b) => rankOf(a.c) - rankOf(b.c) || a.i - b.i)[0]?.c;
+        if (!pick) return;
+        const card = document.importNode(pick, true);
+        card.removeAttribute('data-rank');
+        card.style.order = '';
+        card.dataset.field = rep.dataset.field;
+        const label = card.querySelector('.work-meta span');
+        if (label) label.textContent = rep.dataset.field;
+        if (more) card.appendChild(more);
+        card.querySelectorAll('[data-project-open]').forEach((b) => b.addEventListener('click', () => openProject(b.dataset.projectOpen, b)));
+        rep.replaceWith(card);
+      });
+    }).catch(() => {});
+  }
   $('#project-close').addEventListener('click', closeProject);
   dialog.addEventListener('click', (event) => {
     if (event.target !== dialog) return;
