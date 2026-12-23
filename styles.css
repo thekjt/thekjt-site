@@ -70,3 +70,23 @@ dialog{border:1px solid #bc9d66;padding:0;background:var(--cream);color:var(--in
 .hero-slogan-en{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;letter-spacing:.02em;color:var(--gold);margin-top:18px;white-space:nowrap;display:inline-block;line-height:1.2}
 @media(max-width:680px){.hero-slogan-en{margin-top:12px}}
 .hero-foot p .keep-together{color:inherit;margin-inline:0}
+/* 2026-12-23 아델라인: 개별 업무 상세 보기(티파니 시안) */
+.task-item:hover{color:inherit}
+.task-head{display:flex;align-items:center;gap:12px}
+.task-head h3{margin:0}
+.task-icon{width:22px;height:22px;flex:none;color:#8b7043}
+.task-item>p{margin-top:10px;padding-left:34px}
+.task-more summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:600;color:#806136;margin-top:20px;padding-left:34px}
+.task-more summary::-webkit-details-marker{display:none}
+.task-more summary::after{content:"+";font:normal 19px var(--sans);color:#806136}
+.task-more[open] summary::after{content:"−"}
+.task-more .more-close,.task-more[open] .more-open{display:none}
+.task-more[open] .more-close{display:inline;text-decoration:underline;text-underline-offset:3px}
+.task-more summary:hover{color:var(--ink)}
+.task-panel{margin-top:14px;background:#f6f2e9;border-left:2px solid #b39a70;padding:14px 16px}
+.task-panel p{font-size:13px;line-height:1.8;color:#3f4a55}
+.task-panel p.task-deliver{font-size:12px;color:#6f767c;margin-top:8px}
+.task-inquiry{display:inline-flex;gap:8px;align-items:center;margin-top:12px;font-size:12px;font-weight:700;color:var(--navy);border-bottom:1px solid var(--navy);padding-bottom:1px}
+.task-inquiry i{font-style:normal}
+.task-inquiry:hover{color:#806136;border-color:#806136}
+@media(max-width:680px){.task-grid{grid-template-columns:1fr!important}.task-item>p,.task-more summary{padding-left:32px}.task-more summary,.task-panel p.task-deliver{font-size:11px!important}.task-panel p{font-size:12px}}
