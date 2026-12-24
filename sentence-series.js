@@ -14,12 +14,12 @@
   const play = carousel.querySelector('[data-ss-play]');
   const position = carousel.querySelector('[data-ss-position]');
   let index = 0, timer;
-  let playing = !motion.matches;
+  let playing = true;
   let hovered = false, focused = false;
   function updateTimer() {
     clearInterval(timer);
     play.textContent = playing ? '일시정지' : '자동 넘김 시작';
-    if (playing && !hovered && !focused && !document.hidden) timer = setInterval(() => show(index + 1), 7000);
+    if (playing && !document.hidden) timer = setInterval(() => show(index + 1), 3000);
   }
   function show(next) {
     index = (next + slides.length) % slides.length;
@@ -35,7 +35,6 @@
   carousel.addEventListener('focusin', () => { focused = true; updateTimer(); });
   carousel.addEventListener('focusout', (event) => { focused = carousel.contains(event.relatedTarget); updateTimer(); });
   document.addEventListener('visibilitychange', updateTimer);
-  motion.addEventListener('change', () => { if (motion.matches) playing = false; updateTimer(); });
   show(0);
   updateTimer();
   carousel.querySelector('.ss-controls').hidden = false;
