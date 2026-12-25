@@ -184,3 +184,4 @@ p,li,dd,figcaption,.section-intro,.page-description{text-wrap:pretty}
 @media(max-width:680px){#inquiry-form input:not([type=checkbox]),#inquiry-form select,#inquiry-form textarea{font-size:16px}}
 #inquiry-form>label:not(.consent),#inquiry-form>.form-row,#inquiry-form>#inquiry-other-wrap{margin-top:18px}
 #inquiry-form>label:first-child{margin-top:0}
+.footer-links a.footer-privacy-link{color:#fff;font-weight:700}
