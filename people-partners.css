@@ -34,3 +34,6 @@ a.partner-logo:hover{border-color:#b59a65;box-shadow:0 6px 16px #2a1f0f14}
 @media(max-width:680px){.people-intro .coop-contact{display:grid;grid-template-columns:auto 1fr;column-gap:14px;row-gap:8px}.people-intro .coop-contact span:first-child{grid-row:1/3;align-self:start;padding-top:1px}.people-intro .coop-contact a{justify-self:start}}
 .people-intro .coop-contact .coop-mail,.people-intro .coop-contact .coop-tel{color:var(--gold-dark)}
 @media(max-width:680px){.people-intro .coop-contact .coop-mail,.people-intro .coop-contact .coop-tel{justify-self:start}}
+/* 전화번호: 휴대폰(터치 화면)에서만 전화 걸기 */
+.coop-contact a.coop-tel{pointer-events:none;cursor:default;color:inherit;text-decoration:none}
+@media(pointer:coarse){.coop-contact a.coop-tel{pointer-events:auto}}
