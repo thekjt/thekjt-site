@@ -23,11 +23,11 @@ a.partner-logo:hover{border-color:#b59a65;box-shadow:0 6px 16px #2a1f0f14}
 .people-links .pl-label{font-size:inherit;color:#fff;line-height:1.45}.people-links .m-br{display:none}
 @media(max-width:680px){.people-links .m-br{display:inline}}
 /* KJT & 묶음 */
-.people-symbol.kjt-amp{display:flex;align-items:center;justify-content:center;gap:18px;font-size:110px;line-height:1;align-self:center}
+.people-symbol.kjt-amp{display:flex;align-items:center;justify-content:center;gap:16px;font-size:80px;line-height:1;align-self:center}
 .kjt-amp img{height:110px;width:auto}
 .kjt-amp .amp{display:block;transform:translateY(-4px)}
 .people-intro .coop-contact{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:18px;font-size:15px;font-weight:600;color:var(--gold-dark)}
 .coop-contact span{color:var(--ink)}
 .coop-contact a{border-bottom:1px solid #b59a65;padding-bottom:1px}
 .coop-contact a:hover{color:var(--ink)}
-@media(max-width:680px){.people-symbol.kjt-amp{font-size:76px!important;justify-content:center;gap:14px;text-align:center}.kjt-amp img{height:76px}.people-intro .coop-contact{font-size:14px;gap:6px 14px}}
+@media(max-width:680px){.people-symbol.kjt-amp{font-size:56px!important;justify-content:center;gap:14px;text-align:center}.kjt-amp img{height:76px}.people-intro .coop-contact{font-size:14px;gap:6px 14px}}
