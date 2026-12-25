@@ -28,7 +28,7 @@ a.partner-logo:hover{border-color:#b59a65;box-shadow:0 6px 16px #2a1f0f14}
 .kjt-amp .amp{display:block;transform:translateY(.1em)}
 .people-intro .coop-contact{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:18px;font-size:15px;font-weight:600;color:var(--gold-dark)}
 .coop-contact span:first-child{color:var(--ink)}
-.coop-contact a{border-bottom:1px solid #b59a65;padding-bottom:1px}
+.coop-contact a{border-bottom:0;padding-bottom:0}
 .coop-contact a:hover{color:var(--ink)}
 @media(max-width:680px){.people-symbol.kjt-amp{font-size:56px!important;justify-content:center;gap:14px;text-align:center}.kjt-amp img{height:76px}.people-intro .coop-contact{font-size:14px;gap:6px 14px}}
 @media(max-width:680px){.people-intro .coop-contact{display:grid;grid-template-columns:auto 1fr;column-gap:14px;row-gap:8px}.people-intro .coop-contact span:first-child{grid-row:1/3;align-self:start;padding-top:1px}.people-intro .coop-contact a{justify-self:start}}
