@@ -5,14 +5,14 @@
 .pg-cards a:hover{box-shadow:0 10px 24px #2a1f0f24}
 .pg-cards img{display:block;width:100%;height:auto}
 @media(max-width:680px){.pg-cards{grid-template-columns:repeat(2,1fr);gap:12px}}
-/* 협력 제안하기: 골드 박스 버튼 + 전화·이메일 */
-.partnership-cta .cta-side{display:flex;flex-direction:column;align-items:flex-end;gap:12px}
-.kjt-gold-btn{display:flex;justify-content:space-between;align-items:center;gap:30px;min-width:330px;font-size:21px;font-weight:700;color:#fff;background:#a8834a;border-radius:8px;padding:22px 30px;box-shadow:0 8px 20px #6b4f2426;transition:background .2s,box-shadow .2s,transform .2s}
-.kjt-gold-btn>span:last-child{font-size:24px}
-.kjt-gold-btn:hover{background:#8a6a36;box-shadow:0 12px 26px #6b4f2440;transform:translateY(-2px)}
-.kjt-gold-btn .pl-text{display:flex;align-items:center;gap:22px}
-.kjt-gold-btn .pl-logo{height:58px;width:auto}
-.partnership-cta .coop-contact{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;font-weight:600;color:var(--gold-dark);margin:0}
-.partnership-cta .coop-contact span{color:var(--ink)}
-.partnership-cta .coop-contact a{border-bottom:1px solid #b59a65}
-@media(max-width:680px){.partnership-cta .cta-side{align-items:stretch;margin-top:20px}.kjt-gold-btn{min-width:0;font-size:18px;padding:20px 22px}.kjt-gold-btn .pl-logo{height:46px}.kjt-gold-btn .pl-text{gap:16px}}
+/* 협력 제안하기: 골드 박스 + 바로 아래 전화·이메일 */
+.partnership-cta>p{font-size:21px!important;font-weight:500;color:var(--navy)}
+.partnership-cta .cta-side{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.kjt-gold-btn{display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;color:#fff;background:#a8834a;border-radius:8px;padding:9px 22px;box-shadow:0 6px 16px #6b4f2426;transition:background .2s,box-shadow .2s,transform .2s}
+.kjt-gold-btn .pl-text{display:flex;align-items:center;gap:12px}
+.kjt-gold-btn .pl-logo{height:30px;width:auto}
+.partnership-cta .coop-contact{display:flex;gap:14px;font-size:14px;font-weight:600;color:var(--gold-dark);margin:0}
+.partnership-cta .coop-contact a{border-bottom:0}.partnership-cta .coop-mail{border-bottom:1px solid transparent}
+@media(max-width:680px){.partnership-cta>p{font-size:18px!important}.partnership-cta .cta-side{align-items:flex-start;margin-top:18px}.kjt-gold-btn{font-size:16px;padding:8px 18px}.kjt-gold-btn .pl-logo{height:26px}.partnership-cta .coop-contact{flex-direction:row;flex-wrap:nowrap;gap:12px;font-size:13.5px}}
+.kjt-gold-btn .pl-label{font-size:15px;line-height:1;transform:translateY(2px)}
+@media(max-width:680px){.kjt-gold-btn .pl-label{font-size:13.5px;transform:translateY(1.5px)}}
