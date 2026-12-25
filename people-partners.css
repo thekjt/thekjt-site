@@ -1,0 +1,11 @@
+/* 2026-12-26 아델라인: 함께해 주시는 분들 — 협력처 로고 */
+.partner-cards{margin-top:55px}
+.partner-cards>.eyebrow{margin-bottom:18px}
+.partner-logos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.partner-logos li{display:flex;flex-direction:column;align-items:center;gap:12px}
+.partner-logo{display:flex;align-items:center;justify-content:center;width:100%;height:130px;padding:18px 26px;background:#fff;border:1px solid #d8cfbd;border-radius:8px}
+a.partner-logo{transition:border-color .2s,box-shadow .2s}
+a.partner-logo:hover{border-color:#b59a65;box-shadow:0 6px 16px #2a1f0f14}
+.partner-logo img{max-width:100%;max-height:88px;object-fit:contain}
+.partner-name{font-size:12px;color:#5c6976;text-align:center}
+@media(max-width:680px){.partner-cards{margin-top:40px}.partner-logos{grid-template-columns:1fr;gap:20px}.partner-logo{height:110px}.partner-logo img{max-height:74px;max-width:260px}}

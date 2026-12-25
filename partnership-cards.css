@@ -1,0 +1,7 @@
+/* 2026-12-26 아델라인: 협력 안내 4장 이미지 */
+.partnership-guide-cards{margin-top:55px}
+.pg-cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.pg-cards a{display:block;border:1px solid #d8cfbd;box-shadow:0 6px 16px #2a1f0f12;transition:box-shadow .2s}
+.pg-cards a:hover{box-shadow:0 10px 24px #2a1f0f24}
+.pg-cards img{display:block;width:100%;height:auto}
+@media(max-width:680px){.pg-cards{grid-template-columns:repeat(2,1fr);gap:12px}}
