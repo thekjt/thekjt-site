@@ -165,3 +165,22 @@ p,li,dd,figcaption,.section-intro,.page-description{text-wrap:pretty}
 .footer-top .brand-text small{font-size:21.5px}
 @media(max-width:680px){.site-footer .brand{gap:16px}.footer-top .brand img{width:90px;height:90px}.footer-top .brand-text strong{font-size:32px}.footer-top .brand-text small{font-size:18.1px}}
 @media(max-width:380px){.footer-top .brand img{width:80px;height:80px}.footer-top .brand-text strong{font-size:29px}.footer-top .brand-text small{font-size:16.4px}}
+
+/* 2026-12-26 아델라인: 하단 — 개인정보처리방침·상호·Copyright를 맨 아래 한 덩어리로 */
+.footer-bottom{display:block}
+.footer-bottom>div p.footer-privacy{margin-bottom:4px}
+.footer-bottom>div p.footer-privacy a{color:#fff;font-weight:700;font-size:11px}
+.footer-bottom>div p.footer-biz{color:#d2d5d7}
+.footer-biz .sep{margin:0 10px;color:#6f7f93}
+.footer-bottom>div p.footer-copy{color:#8a9aaf;margin-top:6px}
+/* 2026-12-26 아델라인: 문의 양식 — 바로 접수, 동의, 휴대폰 입력 */
+.work-guide-link,.inquiry-panel .work-guide-link{font-size:12px!important;line-height:1.8}
+.work-guide-link a{font-size:12px;font-weight:600}
+.hp-field{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+#inquiry-form label.consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:12.5px;line-height:1.75;color:#4f5d68;margin:20px 0 6px}
+#inquiry-form label.consent input{width:18px;height:18px;min-height:0;margin:3px 0 0;flex-shrink:0;accent-color:#0c1c32}
+#inquiry-form label.consent a{color:#6b4f24;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+#inquiry-submit[disabled]{opacity:.6;cursor:wait}
+@media(max-width:680px){#inquiry-form input:not([type=checkbox]),#inquiry-form select,#inquiry-form textarea{font-size:16px}}
+#inquiry-form>label:not(.consent),#inquiry-form>.form-row,#inquiry-form>#inquiry-other-wrap{margin-top:18px}
+#inquiry-form>label:first-child{margin-top:0}

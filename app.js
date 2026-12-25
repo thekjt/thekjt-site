@@ -219,19 +219,41 @@
     }
   };
   $('#copy-email').addEventListener('click', () => copy(config.email));
-  $('#copy-inquiry').addEventListener('click', () => copy(getBrief()));
-  form.addEventListener('submit', (event) => {
+  form.addEventListener('submit', async (event) => {
     event.preventDefault();
-    const message = $('#inquiry-message');
-    message.setCustomValidity(message.value.trim() ? '' : '문의 내용을 입력해 주세요.');
+    const status = $('#inquiry-status');
+    const fields = [['#inquiry-name', '성함 또는 소속을 적어 주십시오.'], ['#inquiry-reply', '회신받으실 이메일 또는 전화번호를 적어 주십시오.'], ['#inquiry-message', '문의 내용을 적어 주십시오.']];
+    for (const [sel, msg] of fields) { const el = $(sel); el.setCustomValidity(el.value.trim() ? '' : msg); }
+    const consent = $('#inquiry-consent');
+    consent.setCustomValidity(consent.checked ? '' : '개인정보 수집·이용에 동의해 주십시오.');
     if (!form.reportValidity()) return;
-    const brief = getBrief();
-    const service = inquiryService();
-    const subject = `더케이제이티 프로젝트 문의 | ${service}`;
-    const mailto = `mailto:${config.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(brief)}`;
-    window.location.href = mailto;
-    $('#inquiry-status').textContent = '메일 앱에 문의 초안을 요청했습니다. 앱이 열리지 않으면 ‘문의 내용 복사’를 누른 뒤 kj2107@thekjt.com으로 보내주세요. 실제 발송은 메일 앱에서 완료해 주세요.';
+    const button = $('#inquiry-submit');
+    const field = (name) => (form.elements.namedItem(name)?.value || '').trim();
+    const scopeLabels = {discuss: '상담 후 함께 결정', partial: '필요한 부분 업무', full: '전체 기획 및 운영', ongoing: '협회·단체 정기 업무지원'};
+    const payload = {
+      name: field('name'), reply: field('reply'), message: field('message'),
+      service: inquiryService(), scope: scopeLabels[field('scope')] || scopeLabels.discuss,
+      schedule: field('schedule'), scale: field('scale'), budget: field('budget'),
+      website: field('website'), consent: consent.checked, page: location.pathname
+    };
+    button.disabled = true;
+    status.textContent = '문의를 보내고 있습니다.';
+    try {
+      const res = await fetch('/api/inquiry', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(payload)});
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.ok) throw new Error(data.error || 'send failed');
+      form.reset();
+      syncOther();
+      status.textContent = '문의가 접수되었습니다. 확인 후 연락드리겠습니다.';
+      notify('문의가 접수되었습니다.');
+    } catch {
+      status.textContent = '문의를 보내지 못했습니다. 잠시 후 다시 시도하시거나 010-6326-2107, kj2107@thekjt.com으로 연락 주십시오.';
+    } finally {
+      button.disabled = false;
+    }
   });
+  ['#inquiry-name', '#inquiry-reply'].forEach((sel) => $(sel).addEventListener('input', (event) => event.target.setCustomValidity('')));
+  $('#inquiry-consent').addEventListener('change', (event) => event.target.setCustomValidity(''));
   $('#inquiry-message').addEventListener('input', (event) => event.target.setCustomValidity(''));
 
   if ('IntersectionObserver' in window) {

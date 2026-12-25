@@ -1,0 +1,13 @@
+/* 2026-12-26 아델라인: 개인정보처리방침 */
+.privacy-body{max-width:900px}
+.privacy-lead{font-size:15px;line-height:1.95;color:var(--ink);margin-bottom:34px}
+.privacy-body h2{font-size:18px;line-height:1.6;font-weight:600;letter-spacing:-.02em;margin:38px 0 12px;padding-top:22px;border-top:1px solid #d5cdbd}
+.privacy-body p,.privacy-body li{font-size:14px;line-height:1.95;color:#4f5d68}
+.privacy-body p+p{margin-top:6px}
+.privacy-body ul{margin:8px 0 0 18px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+.privacy-body table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.7;min-width:640px}
+.privacy-body th,.privacy-body td{border:1px solid #d5cdbd;padding:10px 12px;text-align:left;vertical-align:top}
+.privacy-body th{background:#ece7dc;color:var(--ink);font-weight:600}
+.privacy-body td{background:#fff;color:#4f5d68}
+@media(max-width:680px){.privacy-lead{font-size:14px}.privacy-body h2{font-size:16px}.privacy-body p,.privacy-body li{font-size:13.5px}}
