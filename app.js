@@ -270,19 +270,3 @@
  });
 })();
 
-/* 2026-12-26 아델라인: 상단·하단 로고를 누르면 화면이 새로 열리는 느낌으로 메인 첫 화면 이동 */
-(() => {
-  const css = document.createElement('style');
-  css.textContent = 'body.page-leaving{opacity:0;transition:opacity .28s ease}@media(prefers-reduced-motion:reduce){body.page-leaving{transition:none}}';
-  document.head.appendChild(css);
-  document.querySelectorAll('a.brand').forEach((a) => {
-    a.addEventListener('click', (e) => {
-      if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
-      e.preventDefault();
-      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-      document.body.classList.add('page-leaving');
-      setTimeout(() => { window.scrollTo(0, 0); window.location.href = '/'; }, 280);
-    });
-  });
-  window.addEventListener('pageshow', () => document.body.classList.remove('page-leaving'));
-})();
