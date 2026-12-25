@@ -9,3 +9,25 @@ a.partner-logo:hover{border-color:#b59a65;box-shadow:0 6px 16px #2a1f0f14}
 .partner-name{font-size:12px;color:#5c6976;text-align:center}
 .partners-label{display:inline-block;margin-left:18px;vertical-align:middle;font-family:"Cormorant Garamond",var(--sans),serif;font-size:19.5px;font-weight:700;letter-spacing:3.51px;color:#6b4f24;line-height:1}
 @media(max-width:680px){.partner-cards{margin:0 0 40px}.partners-label{display:block;margin:8px 0 0;font-size:18px!important;letter-spacing:3.24px!important}.partner-logos{grid-template-columns:1fr;gap:20px}.partner-logo{height:110px}.partner-logo img{max-height:74px;max-width:260px}}
+/* 하단 링크 박스 버튼 */
+.people-links{gap:24px;border-top:0;padding-top:0}
+.people-links a{flex:1;align-items:center;font-size:21px;font-weight:700;letter-spacing:-.01em;color:#fff;background:#a8834a;border:0;border-radius:8px;padding:32px 36px;box-shadow:0 8px 20px #6b4f2426;transition:background .2s,box-shadow .2s,transform .2s}
+.people-links a span{font-size:24px;color:#fff}
+.people-links a:hover{background:#8a6a36;box-shadow:0 12px 26px #6b4f2440;transform:translateY(-2px)}
+@media(max-width:680px){.people-links{gap:14px}.people-links a{font-size:18px;padding:24px 24px}.people-links a span{font-size:21px}}
+.people-links a .pl-text{display:flex;align-items:center;gap:22px;font-size:inherit;color:#fff}
+.people-links .pl-icon{width:38px;height:38px;flex-shrink:0;color:#fff}
+@media(max-width:680px){.people-links .pl-icon{width:32px;height:32px}.people-links a .pl-text{gap:16px}.people-links a{font-size:17px;padding:22px 20px;gap:12px}}
+.people-links .pl-logo{width:auto;height:58px;flex-shrink:0}
+@media(max-width:680px){.people-links .pl-logo{height:46px}}
+.people-links .pl-label{font-size:inherit;color:#fff;line-height:1.45}.people-links .m-br{display:none}
+@media(max-width:680px){.people-links .m-br{display:inline}}
+/* KJT & 묶음 */
+.people-symbol.kjt-amp{display:flex;align-items:center;justify-content:center;gap:18px;font-size:110px;line-height:1;align-self:center}
+.kjt-amp img{height:110px;width:auto}
+.kjt-amp .amp{display:block;transform:translateY(-4px)}
+.people-intro .coop-contact{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:18px;font-size:15px;font-weight:600;color:var(--gold-dark)}
+.coop-contact span{color:var(--ink)}
+.coop-contact a{border-bottom:1px solid #b59a65;padding-bottom:1px}
+.coop-contact a:hover{color:var(--ink)}
+@media(max-width:680px){.people-symbol.kjt-amp{font-size:76px!important;justify-content:center;gap:14px;text-align:center}.kjt-amp img{height:76px}.people-intro .coop-contact{font-size:14px;gap:6px 14px}}
