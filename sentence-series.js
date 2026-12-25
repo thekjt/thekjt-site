@@ -1,6 +1,6 @@
 (() => {
   const menu = document.querySelector('.menu-toggle');
-  if (!document.querySelector('[data-ss-carousel]') && menu) {
+  if (!document.querySelector('[data-ss-carousel]') && !document.getElementById('inquiry-form') && menu) {
     const nav = document.getElementById(menu.getAttribute('aria-controls'));
     menu.addEventListener('click', () => {
       menu.setAttribute('aria-expanded', String(nav.classList.toggle('open')));

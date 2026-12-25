@@ -25,3 +25,6 @@
 .ss-motto,.ss-detail-motto,.ss-card-quote,.ss-prose blockquote{font-family:"Maru Buri",var(--sans),serif;font-weight:600;font-synthesis:none}
 .page-hero .ss-motto{color:var(--gold);font-size:clamp(19px,2.1vw,27px)}
 .ss-quote-mark{color:var(--gold-dark);font-size:1.52em;line-height:0;vertical-align:-.11em}
+
+.ss-hero .ss-intro{max-width:760px;margin-top:22px}.ss-hero .ss-intro p{color:#d9dde6;line-height:1.85;margin:0 0 12px}.ss-hero .ss-actions{margin-top:24px}
+.ss-hero .ss-button{color:#f7f0e3}.ss-hero .ss-button svg{color:var(--gold)}.ss-hero .ss-button:hover{background:#d7b77c24}
