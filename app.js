@@ -270,3 +270,16 @@
  });
 })();
 
+/* 2026-12-26 아델라인: 메인에서 로고를 누르면 브라우저 새로고침(F5)과 같이 메인을 다시 불러옴 */
+(() => {
+  const onMain = location.pathname === '/' || /\/index(\.html)?$/.test(location.pathname);
+  if (!onMain) return;
+  document.querySelectorAll('a.brand').forEach((a) => {
+    a.addEventListener('click', (e) => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+      e.preventDefault();
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      if (location.hash || location.search) { location.href = '/'; } else { location.reload(); }
+    });
+  });
+})();
