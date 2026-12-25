@@ -25,7 +25,7 @@ a.partner-logo:hover{border-color:#b59a65;box-shadow:0 6px 16px #2a1f0f14}
 /* KJT & 묶음 */
 .people-symbol.kjt-amp{display:flex;align-items:center;justify-content:center;gap:16px;font-size:80px;line-height:1;align-self:center}
 .kjt-amp img{height:110px;width:auto}
-.kjt-amp .amp{display:block;transform:translateY(-4px)}
+.kjt-amp .amp{display:block;transform:translateY(.1em)}
 .people-intro .coop-contact{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:18px;font-size:15px;font-weight:600;color:var(--gold-dark)}
 .coop-contact span{color:var(--ink)}
 .coop-contact a{border-bottom:1px solid #b59a65;padding-bottom:1px}
