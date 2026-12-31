@@ -169,8 +169,8 @@
 <div class="ny-popup" id="ny-popup" role="dialog" aria-modal="true" aria-label="2027년 신년 인사" hidden>
   <div class="ny-popup-backdrop" data-ny-close></div>
   <div class="ny-popup-box">
-    <p class="ny-popup-title">신년인사</p>
-    <picture><source srcset="assets/newyear-2027-card.webp" type="image/webp"><img src="assets/newyear-2027-card.jpg" width="1080" height="1350" alt="2027년 더케이제이티 신년 인사. 새롭게 빛나는 무대에서 2027년 새해를 엽니다. 희망찬 정미년(丁未年) 새해를 맞아 건강과 행운이 늘 함께하시기를 기원합니다. 지난 한 해, 함께 나눈 따뜻한 마음과 좋은 인연이 새해에도 이어지기를 바라며, 기쁨과 보람이 가득한 한 해 되시길 소망합니다. 새해 복 많이 받으십시오. 서울청계로타리클럽 회장, 더케이제이티 대표 김정호 드림. The Kind of Justice Thinking"></picture>
+    <div class="ny-popup-card"><p class="ny-popup-title">신년인사</p>
+    <picture><source srcset="assets/newyear-2027-card.webp" type="image/webp"><img src="assets/newyear-2027-card.jpg" width="1080" height="1350" alt="2027년 더케이제이티 신년 인사. 새롭게 빛나는 무대에서 2027년 새해를 엽니다. 희망찬 정미년(丁未年) 새해를 맞아 건강과 행운이 늘 함께하시기를 기원합니다. 지난 한 해, 함께 나눈 따뜻한 마음과 좋은 인연이 새해에도 이어지기를 바라며, 기쁨과 보람이 가득한 한 해 되시길 소망합니다. 새해 복 많이 받으십시오. 서울청계로타리클럽 회장, 더케이제이티 대표 김정호 드림. The Kind of Justice Thinking"></picture></div>
     <div class="ny-popup-bar"><button type="button" class="ny-popup-today">오늘 하루 보지 않기</button><button type="button" class="ny-popup-close" data-ny-close>닫기 <span aria-hidden="true">✕</span></button></div>
   </div>
 </div>
@@ -178,9 +178,10 @@
 .ny-popup{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:20px}
 .ny-popup[hidden]{display:none}
 .ny-popup-backdrop{position:absolute;inset:0;background:rgba(6,14,26,.72)}
-.ny-popup-box{position:relative;width:min(440px,100%,calc((100dvh - 150px)*0.8));background:#0b1626;border:1px solid #d7b77c66;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.ny-popup-box{position:relative;width:min(440px,100%,calc((100dvh - 96px)*0.8));background:#0b1626;border:1px solid #d7b77c66;box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .ny-popup-box img{display:block;width:100%;height:auto}
-.ny-popup-title{margin:0;padding:12px 16px;text-align:center;color:#e1c795;font-family:"Maru Buri",var(--sans),serif;font-size:20px;font-weight:600;font-synthesis:none;letter-spacing:.08em;border-bottom:1px solid #d7b77c44}
+.ny-popup-card{position:relative;container-type:inline-size}
+.ny-popup-title{position:absolute;left:0;right:0;top:8.5cqw;margin:0;text-align:center;color:#e1c795;font-family:"Maru Buri",var(--sans),serif;font-size:6.4cqw;font-weight:600;font-synthesis:none;letter-spacing:.08em;line-height:1;text-shadow:0 2px 8px rgba(0,0,0,.55);pointer-events:none}
 .ny-popup-bar{display:flex;justify-content:space-between;align-items:stretch;border-top:1px solid #d7b77c44}
 .ny-popup-bar button{flex:1;min-height:48px;border:0;background:#0b1626;color:#e1c795;font-size:14px;font-weight:600;padding:0 16px}
 .ny-popup-bar button+button{border-left:1px solid #d7b77c44}
