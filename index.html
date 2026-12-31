@@ -186,8 +186,8 @@
 </style>
 <script>
 (function(){
-  var END=new Date('2027-01-15T23:59:59+09:00'), KEY='kjtNy2027Hide';
-  var el=document.getElementById('ny-popup'); if(!el||new Date()>END) return;
+  var KEY='kjtNy2027Hide';
+  var el=document.getElementById('ny-popup'); if(!el) return;
   var today=new Date().toLocaleDateString('ko-KR',{timeZone:'Asia/Seoul'});
   try{ if(localStorage.getItem(KEY)===today) return; }catch(e){}
   var last=null;
