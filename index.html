@@ -166,5 +166,38 @@
   <dialog id="project-dialog" aria-labelledby="project-title"><div class="dialog-toolbar"><span>SELECTED WORK & MATERIALS</span><button class="dialog-close" id="project-close" type="button" aria-label="상세 보기 닫기">닫기 <span aria-hidden="true">×</span></button></div><div id="project-content"></div></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
   <noscript><div class="noscript-note">서비스 상세와 문의 연락처는 그대로 이용하실 수 있습니다. 포트폴리오 상세·분류와 문의 메일 작성 기능은 JavaScript를 켜면 사용할 수 있습니다. 이메일: <button type="button" class="email-copy-link" data-copy-address="kj2107@thekjt.com" aria-label="이메일 주소 kj2107@thekjt.com 복사">kj2107@thekjt.com</button><br><button type="button" class="email-copy-link" data-copy-address="kj2107@naver.com" aria-label="이메일 주소 kj2107@naver.com 복사">kj2107@naver.com</button></div></noscript>
+<div class="ny-popup" id="ny-popup" role="dialog" aria-modal="true" aria-label="2027년 신년 인사" hidden>
+  <div class="ny-popup-backdrop" data-ny-close></div>
+  <div class="ny-popup-box">
+    <picture><source srcset="assets/newyear-2027-card.webp" type="image/webp"><img src="assets/newyear-2027-card.jpg" width="1080" height="1350" alt="2027년 더케이제이티 신년 인사. 새롭게 빛나는 무대에서 2027년 새해를 엽니다. 희망찬 정미년(丁未年) 새해를 맞아 건강과 행운이 늘 함께하시기를 기원합니다. 지난 한 해, 함께 나눈 따뜻한 마음과 좋은 인연이 새해에도 이어지기를 바라며, 기쁨과 보람이 가득한 한 해 되시길 소망합니다. 새해 복 많이 받으십시오. 서울청계로타리클럽 회장, 더케이제이티 대표 김정호 드림. The Kind of Justice Thinking"></picture>
+    <div class="ny-popup-bar"><button type="button" class="ny-popup-today">오늘 하루 보지 않기</button><button type="button" class="ny-popup-close" data-ny-close>닫기 <span aria-hidden="true">✕</span></button></div>
+  </div>
+</div>
+<style>
+.ny-popup{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:20px}
+.ny-popup[hidden]{display:none}
+.ny-popup-backdrop{position:absolute;inset:0;background:rgba(6,14,26,.72)}
+.ny-popup-box{position:relative;width:min(440px,100%,calc((100dvh - 96px)*0.8));background:#0b1626;border:1px solid #d7b77c66;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.ny-popup-box img{display:block;width:100%;height:auto}
+.ny-popup-bar{display:flex;justify-content:space-between;align-items:stretch;border-top:1px solid #d7b77c44}
+.ny-popup-bar button{flex:1;min-height:48px;border:0;background:#0b1626;color:#e1c795;font-size:14px;font-weight:600;padding:0 16px}
+.ny-popup-bar button+button{border-left:1px solid #d7b77c44}
+.ny-popup-bar button:hover{background:#13243b;color:#fff}
+</style>
+<script>
+(function(){
+  var END=new Date('2027-01-15T23:59:59+09:00'), KEY='kjtNy2027Hide';
+  var el=document.getElementById('ny-popup'); if(!el||new Date()>END) return;
+  var today=new Date().toLocaleDateString('ko-KR',{timeZone:'Asia/Seoul'});
+  try{ if(localStorage.getItem(KEY)===today) return; }catch(e){}
+  var last=null;
+  function close(){ el.hidden=true; document.body.classList.remove('modal-open'); document.removeEventListener('keydown',onKey); if(last&&last.focus) last.focus(); }
+  function onKey(e){ if(e.key==='Escape') close(); }
+  el.querySelectorAll('[data-ny-close]').forEach(function(b){ b.addEventListener('click',close); });
+  el.querySelector('.ny-popup-today').addEventListener('click',function(){ try{localStorage.setItem(KEY,today);}catch(e){} close(); });
+  last=document.activeElement; el.hidden=false; document.body.classList.add('modal-open'); document.addEventListener('keydown',onKey);
+  el.querySelector('.ny-popup-close').focus({preventScroll:true});
+})();
+</script>
 </body>
 </html>
